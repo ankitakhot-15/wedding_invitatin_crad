@@ -1,0 +1,193 @@
+{
+  "heroHeading": "WEDDING INVITATION",
+  "blessingLine": "With the blessings of Lord Buddha",
+  "paliBlessing": "नमो तस्स भगवतो अरहतो सम्मासम्बुद्धस्स",
+  "brideShortName": "Ananya",
+  "groomShortName": "Siddharth",
+  "brideFullName": "Ananya Deshmukh",
+  "groomFullName": "Siddharth Kamble",
+  "brideBio": "Guided by compassion, grace, and mindfulness, stepping forward into a lifelong partnership of mutual respect and warmth.",
+  "groomBio": "Rooted in gratitude, kindness, and family values, welcoming a shared path illuminated by the Noble Eightfold wisdom.",
+  "brideLineage": "Daughter of Smt. Sunanda & Shri. Rajeshwar Deshmukh · Granddaughter of Late Shri. Prabhakarrao Deshmukh",
+  "groomLineage": "Son of Smt. Vandana & Shri. Milind Kamble · Grandson of Shri. Yashwantrao & Smt. Shakuntala Kamble",
+  "bridePortrait": "/assets/aistudio/1_f60c50c1.jpg",
+  "groomPortrait": "/assets/aistudio/3_237273ab.jpg",
+  "coupleHeroImage": "/assets/aistudio/4_24c1fb02.jpg",
+  "heroBackdropImage": "/src/assets/images/royal_blue_temple_hero_1796742648329.jpg",
+  "entranceDoorsImage": "/src/assets/images/royal_blue_temple_doors_1796742648256.jpg",
+  "venueImage": "/src/assets/images/royal_blue_venue_vihara_1796742647721.jpg",
+  "buddhaImage": "/src/assets/images/royal_gautam_buddha_hd_1796742647718.jpg",
+  "ambedkarImage": "/assets/aistudio/aambedakar_b4bfcb25.jpg",
+  "weddingDateISO": "2026-12-27T11:30:00+05:30",
+  "weddingDateDisplay": "27 December 2026",
+  "weddingDayDisplay": "Sunday",
+  "ceremonyTimeDisplay": "11:30 AM",
+  "ceremonyTimeNote": "Buddha Vandana & Wedding Ceremony",
+  "venueName": "Bodhisattva Cultural Hall & Vihara Courtyard",
+  "venueAddress": "Plot 14, Deekshabhoomi Road, Civil Lines, Nagpur, Maharashtra 440010",
+  "homeGatheringAddress": "Shanti Nivas, 28 Siddharth Nagar, Nagpur, Maharashtra",
+  "city": "Nagpur",
+  "googleMapsUrl": "https://www.google.com/maps/search/?api=1&query=Deekshabhoomi+Nagpur+Maharashtra",
+  "mapEmbedQuery": "Deekshabhoomi, Nagpur, Maharashtra",
+  "inviteMessage": "With the blessings of Lord Buddha and our revered elders, we joyfully invite you and your family to grace this sacred union with your warmth and presence.",
+  "marathiInviteHeading": "सस्नेह निमंत्रण",
+  "marathiInviteBody": "भगवान गौतम बुद्धांच्या पावन आशीर्वादाने आणि वडीलधाऱ्यांच्या शुभाशीर्वादाने, आमच्या दोन्ही परिवारांचा हा मंगल विवाह सोहळा आपल्या स्नेहपूर्ण उपस्थितीत संपन्न होत आहे. आपण सहकुटुंब सहपरिवार उपस्थित राहून नवदांपत्यास शुभाशीर्वाद द्यावेत, ही नम्र विनंती.",
+  "eldersBlessingsLine": "With loving blessings from Shri. Yashwantrao Kamble, Smt. Shakuntala Kamble & All Family Elders",
+  "hashtag": "#AnanyaAndSiddharth2026",
+  "thankYouHeading": "Your Presence Will Make Our Celebration More Special",
+  "thankYouMessage": "May peace, compassion, and shared joy fill every heart gathered with us. Thank you for blessing our new beginning.",
+  "hostsPrimary": "Deshmukh & Kamble Families",
+  "hostsSecondary": "Nagpur · Maharashtra",
+  "countdownCompletedMessage": "The sacred Buddhist wedding celebration has begun — may the union be blessed with harmony and lifelong peace.",
+  "brideFamily": {
+    "title": "Bride's Family",
+    "parentsNames": "Smt. Sunanda & Shri. Rajeshwar Deshmukh",
+    "grandparentsLine": "Late Shri. Prabhakarrao & Smt. Indumati Deshmukh",
+    "eldersAndSiblings": "Pranav Deshmukh (Brother) · Mrunal & Aarav Kulkarni",
+    "residenceLine": "Shanti Nivas, Siddharth Nagar, Nagpur"
+  },
+  "groomFamily": {
+    "title": "Groom's Family",
+    "parentsNames": "Smt. Vandana & Shri. Milind Kamble",
+    "grandparentsLine": "Shri. Yashwantrao & Smt. Shakuntala Kamble",
+    "eldersAndSiblings": "Snehal Kamble (Sister) · Dr. Rohan & Kavita Kamble",
+    "residenceLine": "Panchsheel Enclave, Ramdaspeth, Nagpur"
+  },
+  "ceremonies": [
+    {
+      "id": "buddha-vandana",
+      "title": "Buddha Vandana & Family Gathering",
+      "subtitle": "Evening Prayer, Panchsheel & Warm Welcome",
+      "dateNumber": "26",
+      "monthYear": "Dec 2026",
+      "fullDate": "Saturday, 26 December 2026",
+      "timeText": "06:00 PM Onwards",
+      "venueLine": "Shanti Nivas Courtyard",
+      "venueSubLine": "28 Siddharth Nagar, Nagpur",
+      "quote": "In serene contemplation and shared warmth, two families meet as one.",
+      "description": "A peaceful evening gathering of both families for Trisarana, Panchsheel chanting, floral offerings, and warm hospitality.",
+      "revealMode": "wipe-gold",
+      "revealTitle": "Scratch the Golden Seal",
+      "revealSubtitle": "Brush across to play the Buddha Vandana ceremony video",
+      "revealHint": "Drag across the golden seal to unveil",
+      "videoCaptions": [
+        "Trisarana & Panchsheel · Lighting Sacred Brass Lamps",
+        "Ananya & Siddharth · Evening Buddha Vandana Blessings",
+        "Saturday, 26 December 2026 · 06:00 PM Onwards"
+      ],
+      "showMapButton": false
+    },
+    {
+      "id": "wedding-ceremony",
+      "title": "Buddhist Wedding Ceremony",
+      "subtitle": "Trisarana, Panchsheel & Mangalashtaka Union",
+      "dateNumber": "27",
+      "monthYear": "Dec 2026",
+      "fullDate": "Sunday, 27 December 2026",
+      "timeText": "11:30 AM",
+      "venueLine": "Bodhisattva Cultural Hall & Vihara Courtyard",
+      "venueSubLine": "Plot 14, Deekshabhoomi Road, Nagpur",
+      "quote": "Two hearts united in mindfulness, compassion, and lifelong harmony.",
+      "description": "Traditional Buddhist wedding vows conducted with Trisarana, Panchsheel, white silk ceremonial shawl exchange, and Mangalashtaka blessings.",
+      "revealMode": "wipe-gold",
+      "revealTitle": "Scratch the Sacred Dharma Seal",
+      "revealSubtitle": "Brush across to play the Buddhist Wedding ceremony video",
+      "revealHint": "Drag across the golden seal to unveil",
+      "videoCaptions": [
+        "Sacred Buddhist Vows · Under the Golden Dharma Chakra",
+        "Ananya & Siddharth · Mangalashtaka & Garland Union",
+        "Sunday, 27 December 2026 · 11:30 AM"
+      ],
+      "showMapButton": true
+    },
+    {
+      "id": "blessings-lunch",
+      "title": "Blessings & Family Fellowship",
+      "subtitle": "Elders Blessings & Traditional Feast",
+      "dateNumber": "27",
+      "monthYear": "Dec 2026",
+      "fullDate": "Sunday, 27 December 2026",
+      "timeText": "01:00 PM – 03:30 PM",
+      "venueLine": "Bodhisattva Cultural Hall Dining Pavilion",
+      "venueSubLine": "Deekshabhoomi Road, Nagpur",
+      "quote": "Shared meals and warm blessings nourish a lifetime of togetherness.",
+      "description": "Family greetings, photographs with elders and friends, followed by a celebratory vegetarian feast.",
+      "revealMode": "bodhi-release",
+      "revealTitle": "Release the Bodhi Leaves",
+      "revealSubtitle": "Tap to unveil the Fellowship ceremony film",
+      "revealHint": "Tap the Bodhi emblem to reveal",
+      "videoCaptions": [
+        "Wisdom of the Bodhi Tree · Warm Family Blessings",
+        "Ananya & Siddharth · Joyful Togetherness & Feast",
+        "Sunday, 27 December 2026 · 01:00 PM – 03:30 PM"
+      ],
+      "showMapButton": true
+    },
+    {
+      "id": "evening-reception",
+      "title": "Evening Reception",
+      "subtitle": "Lantern Courtyard Gathering & Music",
+      "dateNumber": "27",
+      "monthYear": "Dec 2026",
+      "fullDate": "Sunday, 27 December 2026",
+      "timeText": "07:00 PM Onwards",
+      "venueLine": "Bodhisattva Cultural Hall & Vihara Courtyard",
+      "venueSubLine": "Deekshabhoomi Road, Nagpur",
+      "quote": "Celebrating a new chapter beneath golden lanterns and gentle melodies.",
+      "description": "An evening of warm conversations, family portraits, and serene instrumental music welcoming the newlyweds.",
+      "revealMode": "gong-chime",
+      "revealTitle": "Tap the Temple Gong Twice",
+      "revealSubtitle": "Chime twice to play the Evening Reception video",
+      "revealHint": "Tap the golden gong to resonate",
+      "videoCaptions": [
+        "Royal Navy Sky · Glowing Vihara Lanterns",
+        "Ananya & Siddharth · Evening Reception Celebration",
+        "Sunday, 27 December 2026 · 07:00 PM Onwards"
+      ],
+      "showMapButton": true
+    }
+  ],
+  "gallery": [
+    {
+      "id": "couple-moment-1",
+      "url": "/assets/aistudio/1_f60c50c1.jpg",
+      "caption": "Joyful laughter together on a tranquil morning",
+      "category": "Couple Portrait"
+    },
+    {
+      "id": "couple-moment-2",
+      "url": "/assets/aistudio/2_f5e1ae59.jpg",
+      "caption": "Warm embrace surrounded by serene white blossoms",
+      "category": "Engagement"
+    },
+    {
+      "id": "couple-moment-3",
+      "url": "/assets/aistudio/3_237273ab.jpg",
+      "caption": "Walking hand in hand toward our shared future",
+      "category": "Celebration"
+    },
+    {
+      "id": "couple-moment-4",
+      "url": "/assets/aistudio/4_24c1fb02.jpg",
+      "caption": "A quiet promise beneath lush green leaves",
+      "category": "Wedding Portrait"
+    }
+  ],
+  "music": {
+    "enabled": true,
+    "sourceType": "custom-url",
+    "customAudioUrl": "/assets/aistudio/O_Rangrez_Bhaag_Milkha_Bhaag_320_Kbps_aef2cca0.mp3",
+    "trackLabel": "O Rangrez — Wedding Background Track",
+    "volume": 0.65
+  },
+  "theme": {
+    "primaryMaroon": "#071B49",
+    "saffronAccent": "#8DBCE5",
+    "antiqueGold": "#D8B568",
+    "warmIvory": "#FFFFFF",
+    "softCream": "#EAF3FA",
+    "deepBrown": "#123B70",
+    "enableFloatingBodhi": true,
+    "enableGoldenParticles": true
+  }
+}

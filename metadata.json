@@ -1,0 +1,8 @@
+{
+  "name": "Sacred Union — Buddhist Wedding Invitation",
+  "description": "A serene, traditional Buddhist digital wedding invitation with cinematic Dharma Chakra & lotus animations, ceremony timeline, gallery, peaceful instrumental music, and dynamic family admin management.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}

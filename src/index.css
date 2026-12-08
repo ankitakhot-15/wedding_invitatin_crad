@@ -1,0 +1,236 @@
+@import "tailwindcss";
+
+@layer base {
+  :root {
+    --royal-navy: #071b49;
+    --deep-blue: #123b70;
+    --gold-antique: #d8b568;
+    --ice-blue: #eaf3fa;
+    --sky-blue: #8dbce5;
+    --pure-white: #ffffff;
+  }
+
+  html {
+    scroll-behavior: smooth;
+    font-family: "Mukta", system-ui, -apple-system, sans-serif;
+    background-color: #071b49;
+    color: #071b49;
+  }
+
+  body {
+    overflow-x: clip;
+  }
+}
+
+.font-display-serif {
+  font-family: "Cormorant Garamond", Georgia, serif;
+}
+
+.font-body-mukta {
+  font-family: "Mukta", system-ui, -apple-system, sans-serif;
+}
+
+/* Light ice-blue silk paper backdrop for alternating light sections */
+.vihara-paper {
+  background-color: var(--ice-blue);
+  background-image:
+    radial-gradient(circle at 16% 12%, color-mix(in srgb, var(--sky-blue) 22%, transparent) 0%, transparent 48%),
+    radial-gradient(circle at 84% 88%, color-mix(in srgb, var(--deep-blue) 9%, transparent) 0%, transparent 50%),
+    linear-gradient(
+      180deg,
+      color-mix(in srgb, var(--pure-white) 58%, transparent) 0%,
+      color-mix(in srgb, var(--ice-blue) 96%, transparent) 100%
+    );
+}
+
+/* Royal navy dark ceremonial canvas for dark alternating sections */
+.royal-navy-canvas {
+  background-color: var(--royal-navy);
+  background-image:
+    radial-gradient(circle at 50% 25%, color-mix(in srgb, var(--sky-blue) 14%, transparent) 0%, transparent 54%),
+    radial-gradient(circle at 18% 82%, color-mix(in srgb, var(--deep-blue) 45%, transparent) 0%, transparent 52%),
+    linear-gradient(180deg, var(--royal-navy) 0%, #051438 60%, var(--royal-navy) 100%);
+}
+
+/* Heirloom invitation card framing */
+.heirloom-frame {
+  position: relative;
+  border: 1px solid color-mix(in srgb, var(--gold-antique) 78%, transparent);
+  box-shadow:
+    0 20px 55px rgba(7, 27, 73, 0.14),
+    inset 0 0 0 6px color-mix(in srgb, var(--pure-white) 72%, transparent),
+    inset 0 0 0 7px color-mix(in srgb, var(--gold-antique) 38%, transparent);
+}
+
+.heirloom-frame-dark {
+  position: relative;
+  border: 1px solid color-mix(in srgb, var(--gold-antique) 75%, transparent);
+  box-shadow:
+    0 24px 64px rgba(3, 12, 34, 0.55),
+    inset 0 0 0 6px color-mix(in srgb, var(--deep-blue) 55%, transparent),
+    inset 0 0 0 7px color-mix(in srgb, var(--gold-antique) 36%, transparent);
+}
+
+/* Traditional Royal Blue, Sky Blue & Antique Gold woven border strip */
+.royal-border-strip {
+  height: 10px;
+  background: repeating-linear-gradient(
+    90deg,
+    var(--royal-navy) 0px,
+    var(--royal-navy) 18px,
+    var(--gold-antique) 18px,
+    var(--gold-antique) 24px,
+    var(--deep-blue) 24px,
+    var(--deep-blue) 38px,
+    var(--sky-blue) 38px,
+    var(--sky-blue) 44px,
+    var(--gold-antique) 44px,
+    var(--gold-antique) 48px
+  );
+  border-bottom: 1px solid color-mix(in srgb, var(--gold-antique) 85%, transparent);
+  box-shadow: 0 2px 12px rgba(4, 14, 38, 0.45);
+}
+
+.gold-divider {
+  height: 1px;
+  background: linear-gradient(
+    90deg,
+    rgba(216, 181, 104, 0) 0%,
+    var(--gold-antique) 50%,
+    rgba(216, 181, 104, 0) 100%
+  );
+}
+
+/* 3D entrance door stage */
+.door-stage {
+  perspective: 1600px;
+}
+
+.door-panel-left {
+  transform-origin: left center;
+  transform-style: preserve-3d;
+}
+
+.door-panel-right {
+  transform-origin: right center;
+  transform-style: preserve-3d;
+}
+
+/* Gentle animations */
+@keyframes slow-spin {
+  from {
+    transform: rotate(0deg);
+  }
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+@keyframes soft-bob {
+  0%,
+  100% {
+    transform: translateY(0px);
+  }
+  50% {
+    transform: translateY(5px);
+  }
+}
+
+@keyframes lotus-breathe {
+  0%,
+  100% {
+    transform: scale(1);
+    opacity: 0.92;
+  }
+  50% {
+    transform: scale(1.06);
+    opacity: 1;
+  }
+}
+
+@keyframes incense-rise {
+  0% {
+    transform: translateY(0px) translateX(0px) scale(0.95);
+    opacity: 0;
+  }
+  25% {
+    opacity: 0.36;
+  }
+  70% {
+    opacity: 0.22;
+  }
+  100% {
+    transform: translateY(-90px) translateX(12px) scale(1.25);
+    opacity: 0;
+  }
+}
+
+@keyframes shimmer-sweep {
+  0% {
+    background-position: -200% center;
+  }
+  100% {
+    background-position: 200% center;
+  }
+}
+
+.animate-slow-spin {
+  animation: slow-spin 42s linear infinite;
+}
+
+.animate-slow-spin-reverse {
+  animation: slow-spin 56s linear infinite reverse;
+}
+
+.animate-soft-bob {
+  animation: soft-bob 2.2s ease-in-out infinite;
+}
+
+.animate-lotus-breathe {
+  animation: lotus-breathe 4.4s ease-in-out infinite;
+}
+
+.animate-incense-1 {
+  animation: incense-rise 7s ease-out infinite;
+}
+
+.animate-incense-2 {
+  animation: incense-rise 8.5s ease-out 2.2s infinite;
+}
+
+.gold-shimmer-text {
+  background: linear-gradient(
+    90deg,
+    var(--gold-antique) 0%,
+    var(--pure-white) 32%,
+    var(--sky-blue) 52%,
+    var(--pure-white) 74%,
+    var(--gold-antique) 100%
+  );
+  background-size: 200% auto;
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+  animation: shimmer-sweep 7s linear infinite;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+  .animate-slow-spin,
+  .animate-slow-spin-reverse,
+  .animate-soft-bob,
+  .animate-lotus-breathe,
+  .animate-incense-1,
+  .animate-incense-2,
+  .gold-shimmer-text {
+    animation: none !important;
+  }
+  .gold-shimmer-text {
+    color: #d8b568;
+    background: none;
+    -webkit-background-clip: border-box;
+    background-clip: border-box;
+  }
+}
